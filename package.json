@@ -1,0 +1,16 @@
+{
+  "name": "array-api-methods",
+  "version": "1.0.0",
+  "description": "Lightweight array API methods implementation for learning.",
+  "main": "src/arrayApiMethods.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "array",
+    "javascript",
+    "api",
+    "methods"
+  ],
+  "license": "MIT"
+}
